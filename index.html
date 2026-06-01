@@ -17,7 +17,7 @@
   <a href="cijene.html" onclick="toggleMenu()">Cijene</a>
   <a href="rute.html" onclick="toggleMenu()">Rute</a>
   <a href="faq.html" onclick="toggleMenu()">Pitanja</a>
-  <a href="kontakt.html" onclick="toggleMenu()">Kontakt</a>
+  <a href="o-nama.html" onclick="toggleMenu()">O nama</a>
   <a href="blog.html" onclick="toggleMenu()">Blog</a>
 </div>
 
@@ -31,7 +31,7 @@
       <a href="cijene.html">Cijene</a>
       <a href="rute.html">Rute</a>
       <a href="faq.html">Pitanja</a>
-      <a href="kontakt.html">Kontakt</a>
+      <a href="o-nama.html">O nama</a>
       <a href="blog.html">Blog</a>
     </div>
     <button class="btn btn--accent btn--sm nav__book" onclick="openBooking()">Rezerviraj</button>
@@ -55,7 +55,7 @@
     </div>
     <div class="hero__stats">
       <div class="hero__stat"><div class="hero__stat-val">10</div><div class="hero__stat-label">Quadova</div></div>
-      <div class="hero__stat"><div class="hero__stat-val">od €80</div><div class="hero__stat-label">Pola dana</div></div>
+      <div class="hero__stat"><div class="hero__stat-val">od €100</div><div class="hero__stat-label">Pola dana</div></div>
       <div class="hero__stat"><div class="hero__stat-val">15+</div><div class="hero__stat-label">Ruta</div></div>
       <div class="hero__stat"><div class="hero__stat-val">16 god</div><div class="hero__stat-label">Iskustva</div></div>
     </div>
@@ -178,7 +178,7 @@
             <span class="chip chip--accent">Max snaga</span>
           </div>
           <div class="fleet-card__price">
-            <span class="fleet-card__price-val">€80</span>
+            <span class="fleet-card__price-val">€100</span>
             <span class="fleet-card__price-label">/ pola dana</span>
           </div>
         </div>
@@ -226,31 +226,39 @@
       </div>
       <a href="cijene.html" class="btn btn--ghost btn--sm">Svi detalji →</a>
     </div>
-    <div class="pricing-grid">
-
-      <div class="pricing-card">
-        <div class="pricing-card__type">Pola dana</div>
-        <div class="pricing-card__price">€100 <small>/ 6h</small></div>
-        <div class="pricing-card__duration">Svi modeli osim Linhai 1000</div>
-        <ul class="pricing-card__features">
-          <li>Gorivo, oprema, obuka</li>
-          <li>Do 100 km uključeno</li>
-          <li>Savršeno za prvi put</li>
-        </ul>
-        <button class="btn btn--ghost btn--block" onclick="openBooking('standard','half')">Rezerviraj →</button>
-      </div>
+    <div class="pricing-grid" style="max-width:100%">
 
       <div class="pricing-card pricing-card--pop">
-        <div class="pricing-card__badge">Najpopularnije</div>
-        <div class="pricing-card__type">Cijeli dan</div>
-        <div class="pricing-card__price">€150 <small>/ 12h</small></div>
-        <div class="pricing-card__duration">Svi modeli osim Linhai 1000</div>
-        <ul class="pricing-card__features">
-          <li>Gorivo, oprema, obuka</li>
-          <li>Do 100 km uključeno</li>
-          <li>Maksimalno vrijeme na stazi</li>
-        </ul>
-        <button class="btn btn--accent btn--block" onclick="openBooking('standard','full')">Rezerviraj →</button>
+        <div class="pricing-card__badge">4 vozila</div>
+        <div class="pricing-card__type">Segway AT5L</div>
+        <div class="pricing-card__price">€100 <small>/ 6h</small></div>
+        <div class="pricing-card__duration">Cijeli dan: €150 / 12h</div>
+        <ul class="pricing-card__features"><li>Agilnost i moderna tehnologija</li><li>Gorivo, oprema, obuka uključeni</li></ul>
+        <button class="btn btn--accent btn--block" onclick="openBooking('segway','half')">Rezerviraj →</button>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-card__type">Linhai 550L</div>
+        <div class="pricing-card__price">€100 <small>/ 6h</small></div>
+        <div class="pricing-card__duration">Cijeli dan: €150 / 12h</div>
+        <ul class="pricing-card__features"><li>Pouzdani i robusni · 550cc</li><li>Gorivo, oprema, obuka uključeni</li></ul>
+        <button class="btn btn--ghost btn--block" onclick="openBooking('linhai550','half')">Rezerviraj →</button>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-card__type">Linhai 650 Landforce</div>
+        <div class="pricing-card__price">€100 <small>/ 6h</small></div>
+        <div class="pricing-card__duration">Cijeli dan: €150 / 12h</div>
+        <ul class="pricing-card__features"><li>Terenski ratnik · 650cc</li><li>Gorivo, oprema, obuka uključeni</li></ul>
+        <button class="btn btn--ghost btn--block" onclick="openBooking('linhai650','half')">Rezerviraj →</button>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-card__type">Linhai 1000</div>
+        <div class="pricing-card__price">€100 <small>/ 6h</small></div>
+        <div class="pricing-card__duration">Cijeli dan: €150 / 12h</div>
+        <ul class="pricing-card__features"><li>Brutalna snaga · 1000cc</li><li>Gorivo, oprema, obuka uključeni</li></ul>
+        <button class="btn btn--ghost btn--block" onclick="openBooking('linhai1000','half')">Rezerviraj →</button>
       </div>
 
       <div class="pricing-card">
@@ -258,16 +266,12 @@
         <div class="pricing-card__type">Djeca od 6+</div>
         <div class="pricing-card__price">€60 <small>/ 6h</small></div>
         <div class="pricing-card__duration">Cijeli dan: €120</div>
-        <ul class="pricing-card__features">
-          <li>Dječja oprema uključena</li>
-          <li>Obuka i nadzor</li>
-          <li>30km prikladnih staza</li>
-        </ul>
+        <ul class="pricing-card__features"><li>Dječja oprema uključena</li><li>30km prikladnih staza</li></ul>
         <button class="btn btn--ghost btn--block" onclick="openBooking('kids','half')">Rezerviraj →</button>
       </div>
 
     </div>
-    <p style="text-align:center;margin-top:1rem;font-size:0.6rem;color:var(--text-3)">Linhai 1000: €80 / pola dana · €150 / cijeli dan · Ograničenje 100 km, svaki dodatni km = €1 · Depozit €200 (vraća se u cijelosti) · <a href="cijene.html" style="color:var(--accent)">Svi detalji →</a> · <a href="pravila.html" style="color:var(--text-2)">Pravila i uvjeti najma</a></p>
+    <p style="text-align:center;margin-top:1rem;font-size:0.6rem;color:var(--text-3)">Ograničenje 100 km, svaki dodatni km = €1 · Depozit €200 (vraća se u cijelosti) · <a href="cijene.html" style="color:var(--accent)">Svi detalji →</a> · <a href="pravila.html" style="color:var(--text-2)">Pravila i uvjeti najma</a></p>
   </div>
 </section>
 
@@ -353,7 +357,7 @@
         <div class="cta-banner__phone">+385 95 544 2541</div>
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
           <button class="btn btn--accent" onclick="openBooking()">Rezerviraj vožnju →</button>
-          <a href="kontakt.html" class="btn btn--ghost">Kontakt i lokacija</a>
+          <a href="o-nama.html" class="btn btn--ghost">Kontakt i lokacija</a>
         </div>
         <div style="font-size:0.6rem;color:var(--text-3);line-height:1.6;position:relative">
           <strong style="color:var(--text-2)">Velikopoljska 22A</strong><br>
@@ -377,10 +381,12 @@
     <div class="modal__sub">Odaberi opcije i pošalji nam WhatsApp poruku</div>
     <div class="modal__group">
       <label class="modal__label">Tip quada</label>
-      <div class="modal__toggle modal__toggle--3" id="typeToggle">
-        <button class="modal__toggle-btn active" data-type="standard" onclick="setType('standard')">Standard<span class="toggle-price">550-650cc</span></button>
-        <button class="modal__toggle-btn" data-type="linhai1000" onclick="setType('linhai1000')">Linhai 1000<span class="toggle-price">1000cc</span></button>
-        <button class="modal__toggle-btn" data-type="kids" onclick="setType('kids')">Dječji<span class="toggle-price">6+ god</span></button>
+      <div class="modal__toggle" id="typeToggle" style="grid-template-columns:1fr 1fr;gap:0.35rem">
+        <button class="modal__toggle-btn active" data-type="segway" onclick="setType('segway')">Segway AT5L<span class="toggle-price">4 vozila</span></button>
+        <button class="modal__toggle-btn" data-type="linhai550" onclick="setType('linhai550')">Linhai 550L<span class="toggle-price">2 vozila</span></button>
+        <button class="modal__toggle-btn" data-type="linhai650" onclick="setType('linhai650')">Linhai 650<span class="toggle-price">2 vozila</span></button>
+        <button class="modal__toggle-btn" data-type="linhai1000" onclick="setType('linhai1000')">Linhai 1000<span class="toggle-price">2 vozila</span></button>
+        <button class="modal__toggle-btn" data-type="kids" onclick="setType('kids')">Dječji quad<span class="toggle-price">6+ god</span></button>
       </div>
     </div>
     <div class="modal__group">
@@ -403,7 +409,7 @@
       </div>
     </div>
     <div class="modal__summary">
-      <div class="modal__summary-row"><span>Quad</span><span id="sumType">Quad (Segway / Linhai 550 / 650)</span></div>
+      <div class="modal__summary-row"><span>Quad</span><span id="sumType">Segway AT5L</span></div>
       <div class="modal__summary-row"><span>Trajanje</span><span id="sumDur">Pola dana (6h)</span></div>
       <div class="modal__summary-row"><span>Quadova</span><span id="sumCount">1</span></div>
       <div class="modal__summary-total"><span>Ukupno</span><span id="sumTotal">€100</span></div>
@@ -438,7 +444,7 @@
         <div class="footer__col-title">Info</div>
         <ul class="footer__links">
           <li><a href="faq.html">Pitanja</a></li>
-          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="o-nama.html">O nama</a></li>
           <li><a href="#">Privatnost</a></li>
           <li><a href="pravila.html">Pravila najma</a></li>
         </ul>

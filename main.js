@@ -36,13 +36,17 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
 // ═══ BOOKING MODAL ═══
 const prices = {
-  standard: { half: 100, full: 150 },
-  linhai1000: { half: 80, full: 150 },
+  segway: { half: 100, full: 150 },
+  linhai550: { half: 100, full: 150 },
+  linhai650: { half: 100, full: 150 },
+  linhai1000: { half: 100, full: 150 },
   kids: { half: 60, full: 120 }
 };
 
 const typeLabels = {
-  standard: 'Quad (Segway / Linhai 550 / 650)',
+  segway: 'Segway AT5L',
+  linhai550: 'Linhai 550L',
+  linhai650: 'Linhai 650 Landforce',
   linhai1000: 'Linhai 1000',
   kids: 'Dječji quad'
 };
@@ -53,7 +57,7 @@ const durLabels = {
 };
 
 let booking = {
-  type: 'standard',
+  type: 'segway',
   duration: 'half',
   count: 1,
   date: ''
@@ -73,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function openBooking(type, duration) {
-  booking.type = type || 'standard';
+  booking.type = type || 'segway';
   booking.duration = duration || 'half';
   booking.count = 1;
   setType(booking.type);
